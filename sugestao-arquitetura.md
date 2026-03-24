@@ -20,12 +20,12 @@ Definir uma arquitetura moderna, escalável e robusta para desenvolvimento de si
 
 ### 1. Separação de responsabilidades
 
-| Camada     | Responsabilidade                                                         |
-| ---------- | ------------------------------------------------------------------------ |
+| Camada   | Responsabilidade                                                      |
+| -------- | --------------------------------------------------------------------- |
 | `.md`    | Regras, contexto, comportamento, políticas e documentação operacional |
-| `.ts`    | Execução, integração, validação, observabilidade e orquestração  |
-| `.ai/`   | Contexto e instruções para IDEs                                        |
-| `schema` | Contratos formais de entrada, saída e ferramentas                       |
+| `.ts`    | Execução, integração, validação, observabilidade e orquestração       |
+| `.ai/`   | Contexto e instruções para IDEs                                       |
+| `schema` | Contratos formais de entrada, saída e ferramentas                     |
 
 ### 2. Sistema autoexplicativo
 
