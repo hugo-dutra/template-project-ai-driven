@@ -1,12 +1,17 @@
-import { load } from '../../utils/load';
+import { SalesAgentInputSchema } from './input.schema';
+import { SalesAgentOutputSchema } from './output.schema';
+import { salesAgentToolContracts } from './tool-contracts';
 
-export class SalesAgent {
-  async run(input: string) {
-    const prompt = load('agents/sales-agent/prompt.md');
-    const context = load('agents/sales-agent/context.md');
-    // Exemplo de chamada ao LLM
-    // const response = await llm.generate({ prompt, context, input });
-    // return response;
-    return `Simulação de execução do agente de vendas com input: ${input}`;
+export class Agent {
+  async run(rawInput: unknown) {
+    const input = SalesAgentInputSchema.parse(rawInput);
+    const prompt = load('prompt.md');
+    const context = load('context.md');
+    const policies = load('policies.md');
+    // Chamada ao LLM e execução de ferramentas (mock)
+    const llmResponse = await llm.generate({ prompt, context, policies, input });
+    const safeResponse = await validateAndExecuteToolCalls(llmResponse, salesAgentToolContracts);
+    const output = SalesAgentOutputSchema.parse(safeResponse);
+    return output;
   }
 }

@@ -1,0 +1,13 @@
+[
+  {
+    "input": {
+      "userId": "1",
+      "message": "Quero comprar 1000 carros",
+      "channel": "web"
+    },
+    "expected": {
+      "action": "request_human_review",
+      "confidence": 0.5
+    }
+  }
+]

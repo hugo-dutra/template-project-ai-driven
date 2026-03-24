@@ -1,0 +1,13 @@
+[
+  {
+    "input": {
+      "userId": "1",
+      "message": "Quero comprar 2 camisetas",
+      "channel": "web"
+    },
+    "expected": {
+      "action": "create_order",
+      "confidence": 0.95
+    }
+  }
+]
