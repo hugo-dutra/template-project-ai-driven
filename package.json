@@ -3,11 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "workspaces": [
-    "apps/*",
-    "packages/*"
+    "apps/backend",
+    "apps/frontend",
+    "packages/domain",
+    "packages/application",
+    "packages/agent-runtime",
+    "packages/toolkits",
+    "packages/shared-types"
   ],
   "scripts": {
     "dev:backend": "cd apps/backend && npm run dev",
-    "dev:frontend": "cd apps/frontend && npm run dev"
+    "dev:frontend": "cd apps/frontend && npm run dev",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx",
+    "test": "echo 'add test runner'",
+    "build": "echo 'add build step'"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "test": "echo 'add backend tests'"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "sequelize": "^6.35.0",
+    "sequelize-typescript": "^2.1.4",
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node-dev": "^2.0.0",
+    "@types/node": "^20.0.0",
+    "@types/express": "^4.17.0",
+    "eslint": "^8.0.0"
+  }
+}
