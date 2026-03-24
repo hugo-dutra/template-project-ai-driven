@@ -1,0 +1,12 @@
+{
+  "Create Agent": {
+    "prefix": "agent",
+    "body": [
+      "export class ${1:AgentName} {",
+      " async run(input: string) {",
+      " // TODO",
+      " }",
+      "}"
+    ]
+  }
+}
